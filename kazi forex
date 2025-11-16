@@ -1,0 +1,7 @@
+cd /path/to/kazi-forex-website
+git init
+git add .
+git commit -m "Initial site"
+# create a repo on GitHub via the web, then:
+git remote add origin https://github.com/<yourname>/<repo>.git
+git push -u origin main
